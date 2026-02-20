@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}Credit Analysis Request Submitted{% endblock %}
+
+{% block content %}
+<section class="confirmation-section">
+    <div class="confirmation-container">
+        <div class="confirmation-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="32" cy="32" r="30" fill="#e6f7ff" stroke="#3b82f6" stroke-width="3"/>
+                <path d="M20 34l8 8 16-16" stroke="#22c55e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+        </div>
+        <h1>Your request for credit analysis is now under review.</h1>
+        <p class="confirmation-subtext">Thanks for submitting your credit analysis request.<br>
+        A credit strategist will review your submitted information and contact you shortly to outline the next steps in your credit analysis.</p>
+    </div>
+</section>
+{% endblock %}

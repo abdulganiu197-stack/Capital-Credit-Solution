@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Login - Capital Credit Solution{% endblock %}
+
+{% block content %}
+<section class="login-section">
+    <div class="container login-container">
+        <div class="login-box">
+            <h1>Admin Login</h1>
+            <p class="login-subtitle">Enter your credentials to access the admin dashboard</p>
+            
+            <form method="POST" class="login-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter username" required autofocus>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password" required>
+                </div>
+                
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}

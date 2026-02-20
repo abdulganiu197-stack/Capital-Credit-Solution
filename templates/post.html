@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} - Capital Credit Solution{% endblock %}
+
+{% block content %}
+<section class="blog-post-section">
+    <div class="container blog-post-container">
+        <a href="/blog" class="blog-back-link">← Back to Blog</a>
+        
+        <article class="blog-post">
+            {% if post.image %}
+            <div class="post-featured-image">
+                <img src="{{ url_for('static', filename='uploads/' + post.image) }}" alt="{{ post.title }}">
+            </div>
+            {% endif %}
+            
+            <div class="post-meta">
+                <span class="post-date">{{ post.date_posted.strftime('%B %d, %Y') }}</span>
+            </div>
+            
+            <h1 class="post-title">{{ post.title }}</h1>
+            
+            <div class="post-content">
+                {{ post.content }}
+            </div>
+        </article>
+    </div>
+</section>
+{% endblock %}

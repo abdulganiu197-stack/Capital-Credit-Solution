@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block title %}Contact & Inquiry - Capital Credit Solution{% endblock %}
+
+{% block content %}
+<section class="inquiry-hero">
+    <div class="container inquiry-hero-container">
+        <h1>Contact Capital Credit Solution</h1>
+        <p class="inquiry-lead">Have questions about your credit report or strategic analysis? Our team is here to help you understand your options and next steps.</p>
+        <a href="/consultation" class="btn-inquiry-hero">Request Credit Analysis</a>
+        <p class="inquiry-hero-sub">Submit your information for a structured review by a credit strategist.</p>
+    </div>
+</section>
+
+<section class="inquiry-ways">
+    <div class="container inquiry-ways-container">
+        <h2 class="inquiry-ways-title">Other Ways to Reach Us</h2>
+        <div class="inquiry-ways-grid">
+            <div class="inquiry-way-card">
+                <div class="inquiry-way-icon email">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="16" r="15" stroke="white" stroke-width="2.5"/><path d="M8 12l8 6 8-6" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="inquiry-way-label">
+                    <span class="inquiry-way-emoji">📧</span>
+                    Email
+                </div>
+                <a href="mailto:support@capitalcreditsolution.com" class="inquiry-way-link">support@capitalcreditsolution.com</a>
+                <div class="inquiry-way-desc">(For general inquiries)</div>
+            </div>
+            <div class="inquiry-way-card">
+                <div class="inquiry-way-icon phone">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="16" r="15" stroke="white" stroke-width="2.5"/><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 19.85a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 5.18 2 2 0 0 1 4.3 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.28 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="inquiry-way-label">
+                    <span class="inquiry-way-emoji">📞</span>
+                    Phone
+                </div>
+                <a href="tel:1-513-413-3900" class="inquiry-way-link">+1 (513) 413-3900</a>
+            </div>
+            <div class="inquiry-way-card">
+                <div class="inquiry-way-icon message">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="16" r="15" stroke="white" stroke-width="2.5"/><rect x="10" y="14" width="12" height="4" rx="2" fill="white"/><circle cx="16" cy="16" r="1.5" fill="#17190E"/></svg>
+                </div>
+                <div class="inquiry-way-label">
+                    <span class="inquiry-way-emoji">🔒</span>
+                    Secure Message
+                </div>
+                <div class="inquiry-way-desc">Use the form below to send a message directly to our team.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="inquiry-form-section">
+    <div class="container inquiry-form-container">
+        <h2 class="inquiry-form-title">Send a Message</h2>
+        <form method="POST" action="/inquiry" class="inquiry-form">
+            <div class="inquiry-form-row">
+                <div class="inquiry-form-group">
+                    <label for="fullName">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        Full Name
+                    </label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Full Name" required>
+                </div>
+                <div class="inquiry-form-group">
+                    <label for="email">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        Email Address
+                    </label>
+                    <input type="email" id="email" name="email" placeholder="Email Address" required>
+                </div>
+            </div>
+            <div class="inquiry-form-row">
+                <div class="inquiry-form-group">
+                    <label for="phone">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        Phone Number
+                    </label>
+                    <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="inquiry-form-group">
+                    <label for="reason">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 16v-4M12 8h.01"></path>
+                        </svg>
+                        Reason for Inquiry
+                    </label>
+                    <input type="text" id="reason" name="reason" placeholder="Reason for Inquiry">
+                </div>
+            </div>
+            <div class="inquiry-form-group full-width">
+                <label for="message">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                    Message
+                </label>
+                <textarea id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
+            </div>
+            <div class="inquiry-form-group checkbox">
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I agree to the <a href="/terms">Terms & Conditions</a> and <a href="/privacy">Privacy Policy</a> and consent to be contacted regarding my request.</label>
+            </div>
+            <button type="submit" class="btn-inquiry-submit">Submit Inquiry</button>
+        </form>
+    </div>
+</section>
+{% endblock %}
